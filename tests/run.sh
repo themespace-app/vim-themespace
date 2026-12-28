@@ -18,7 +18,7 @@ until_so() {
 vim=$(readlink -f "$(command -v "${1:-vim}")")
 unset TMUX
 export TERM=xterm-256color COLORTERM=truecolor TMUX_TMPDIR="$home"
-trap 'tmux kill-server 2>/dev/null || true; rm -rf "$home"' EXIT
+trap 'tmux kill-server 2>/dev/null || true; sleep 0.3; rm -rf "$home" || true' EXIT
 mkdir -p "$HOME/.vim/colors" "$HOME/.vim/pack/themes/start"
 ln -s "$here" "$HOME/.vim/pack/themes/start/vim-themespace"
 printf 'highlight clear\nlet g:colors_name = "mine"\nhighlight Normal guifg=#abcdef guibg=#123456\n' >"$HOME/.vim/colors/mine.vim"
@@ -33,7 +33,7 @@ shows() { tmux capture-pane -p | grep -qF "$1"; }
 hides() { ! shows "$1"; }
 is_on() { rm -f "$home/said"; tmux send-keys Escape; sleep 0.1; tmux send-keys ":call Tell()" Enter; sleep 0.2; [ "$(cat "$home/said" 2>/dev/null)" = "$1" ]; }
 tmux -f /dev/null new-session -d -x 100 -y 36 "sleep 1000"
-tmux set -g escape-time 10; tmux set -ga terminal-features ",*:RGB"
+tmux set -g remain-on-exit on; tmux set -g escape-time 10; tmux set -ga terminal-features ",*:RGB"
 start() {
   tmux respawn-pane -k "exec '$vim' '$here/doc/themespace.txt'"
   until_so "Vim didn't start" shows "Themes for Vim"
