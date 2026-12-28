@@ -1,0 +1,13 @@
+*themespace.txt*  Themes for Vim, picked inside it
+
+:ThemeSpace                                                      *:ThemeSpace*
+    Lists the themes. Type to find one by name, and move with the arrows or
+    CTRL-N and CTRL-P. <Enter> puts one on, <Tab> chooses whether that's for
+    light mode, dark mode or both, and <Esc> closes the list.
+
+    A pick stays the next time Vim starts. "My own settings", last in the
+    list, goes back to what your vimrc has.
+
+    If the ThemeSpace hub has Vim, a pick is for every app in its group.
+
+vim:tw=78:ft=help:norl:
