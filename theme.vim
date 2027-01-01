@@ -76,10 +76,10 @@ if s:mode ==# "light"
   highlight Removed guifg=#{{light.error}} guibg=NONE gui=NONE cterm=NONE
   highlight ModeMsg guifg=#{{light.foreground}} guibg=NONE gui=NONE cterm=NONE
   highlight Underlined guifg=#{{light.info}} guibg=NONE gui=underline cterm=underline
-  highlight CursorLine guifg=NONE guibg=#{{light.mix1}} gui=NONE cterm=NONE
-  highlight CursorColumn guifg=NONE guibg=#{{light.mix1}} gui=NONE cterm=NONE
-  highlight ColorColumn guifg=NONE guibg=#{{light.mix1}} gui=NONE cterm=NONE
-  highlight CursorLineNr guifg=#{{light.foreground}} guibg=#{{light.mix1}} gui=NONE cterm=NONE
+  highlight CursorLine guifg=NONE guibg=#{{light.background_foreground_0_05}} gui=NONE cterm=NONE
+  highlight CursorColumn guifg=NONE guibg=#{{light.background_foreground_0_05}} gui=NONE cterm=NONE
+  highlight ColorColumn guifg=NONE guibg=#{{light.background_foreground_0_05}} gui=NONE cterm=NONE
+  highlight CursorLineNr guifg=#{{light.foreground}} guibg=#{{light.background_foreground_0_05}} gui=NONE cterm=NONE
   highlight Cursor guifg=#{{light.accentForeground}} guibg=#{{light.accentFill}} gui=NONE cterm=NONE
   highlight Visual guifg=#{{light.selectionForeground}} guibg=#{{light.selection}} gui=NONE cterm=NONE
   highlight MatchParen guifg=#{{light.foreground}} guibg=#{{light.selection}} gui=NONE cterm=NONE
@@ -97,10 +97,10 @@ if s:mode ==# "light"
   highlight TabLine guifg=#{{light.muted}} guibg=#{{light.surface}} gui=NONE cterm=NONE
   highlight TabLineFill guifg=#{{light.muted}} guibg=#{{light.surface}} gui=NONE cterm=NONE
   highlight TabLineSel guifg=#{{light.foreground}} guibg=#{{light.background}} gui=NONE cterm=NONE
-  highlight DiffAdd guifg=NONE guibg=#{{light.mix2}} gui=NONE cterm=NONE
-  highlight DiffChange guifg=NONE guibg=#{{light.mix3}} gui=NONE cterm=NONE
-  highlight DiffText guifg=NONE guibg=#{{light.mix4}} gui=NONE cterm=NONE
-  highlight DiffDelete guifg=#{{light.error}} guibg=#{{light.mix5}} gui=NONE cterm=NONE
+  highlight DiffAdd guifg=NONE guibg=#{{light.background_success_0_2}} gui=NONE cterm=NONE
+  highlight DiffChange guifg=NONE guibg=#{{light.background_warning_0_15}} gui=NONE cterm=NONE
+  highlight DiffText guifg=NONE guibg=#{{light.background_warning_0_35}} gui=NONE cterm=NONE
+  highlight DiffDelete guifg=#{{light.error}} guibg=#{{light.background_error_0_2}} gui=NONE cterm=NONE
   highlight SpellBad guifg=#{{light.error}} guibg=NONE gui=undercurl cterm=undercurl
   highlight SpellCap guifg=#{{light.warning}} guibg=NONE gui=undercurl cterm=undercurl
   highlight SpellRare guifg=#{{light.warning}} guibg=NONE gui=undercurl cterm=undercurl
@@ -146,10 +146,10 @@ else
   highlight Removed guifg=#{{dark.error}} guibg=NONE gui=NONE cterm=NONE
   highlight ModeMsg guifg=#{{dark.foreground}} guibg=NONE gui=NONE cterm=NONE
   highlight Underlined guifg=#{{dark.info}} guibg=NONE gui=underline cterm=underline
-  highlight CursorLine guifg=NONE guibg=#{{dark.mix1}} gui=NONE cterm=NONE
-  highlight CursorColumn guifg=NONE guibg=#{{dark.mix1}} gui=NONE cterm=NONE
-  highlight ColorColumn guifg=NONE guibg=#{{dark.mix1}} gui=NONE cterm=NONE
-  highlight CursorLineNr guifg=#{{dark.foreground}} guibg=#{{dark.mix1}} gui=NONE cterm=NONE
+  highlight CursorLine guifg=NONE guibg=#{{dark.background_foreground_0_05}} gui=NONE cterm=NONE
+  highlight CursorColumn guifg=NONE guibg=#{{dark.background_foreground_0_05}} gui=NONE cterm=NONE
+  highlight ColorColumn guifg=NONE guibg=#{{dark.background_foreground_0_05}} gui=NONE cterm=NONE
+  highlight CursorLineNr guifg=#{{dark.foreground}} guibg=#{{dark.background_foreground_0_05}} gui=NONE cterm=NONE
   highlight Cursor guifg=#{{dark.accentForeground}} guibg=#{{dark.accentFill}} gui=NONE cterm=NONE
   highlight Visual guifg=#{{dark.selectionForeground}} guibg=#{{dark.selection}} gui=NONE cterm=NONE
   highlight MatchParen guifg=#{{dark.foreground}} guibg=#{{dark.selection}} gui=NONE cterm=NONE
@@ -167,10 +167,10 @@ else
   highlight TabLine guifg=#{{dark.muted}} guibg=#{{dark.surface}} gui=NONE cterm=NONE
   highlight TabLineFill guifg=#{{dark.muted}} guibg=#{{dark.surface}} gui=NONE cterm=NONE
   highlight TabLineSel guifg=#{{dark.foreground}} guibg=#{{dark.background}} gui=NONE cterm=NONE
-  highlight DiffAdd guifg=NONE guibg=#{{dark.mix2}} gui=NONE cterm=NONE
-  highlight DiffChange guifg=NONE guibg=#{{dark.mix3}} gui=NONE cterm=NONE
-  highlight DiffText guifg=NONE guibg=#{{dark.mix4}} gui=NONE cterm=NONE
-  highlight DiffDelete guifg=#{{dark.error}} guibg=#{{dark.mix5}} gui=NONE cterm=NONE
+  highlight DiffAdd guifg=NONE guibg=#{{dark.background_success_0_2}} gui=NONE cterm=NONE
+  highlight DiffChange guifg=NONE guibg=#{{dark.background_warning_0_15}} gui=NONE cterm=NONE
+  highlight DiffText guifg=NONE guibg=#{{dark.background_warning_0_35}} gui=NONE cterm=NONE
+  highlight DiffDelete guifg=#{{dark.error}} guibg=#{{dark.background_error_0_2}} gui=NONE cterm=NONE
   highlight SpellBad guifg=#{{dark.error}} guibg=NONE gui=undercurl cterm=undercurl
   highlight SpellCap guifg=#{{dark.warning}} guibg=NONE gui=undercurl cterm=undercurl
   highlight SpellRare guifg=#{{dark.warning}} guibg=NONE gui=undercurl cterm=undercurl
