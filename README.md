@@ -7,12 +7,17 @@
 
 Run `:ThemeSpace`, type a name or move to a theme, press Enter. It stays the next time Vim starts.
 
-- **447 themes come with it**, and the ones Vim already has are in the same list.
+- **661 themes come with it**, and the ones Vim already has are in the same list.
+- **Tabs** for your favorites, your own, ThemeSpace's, what people share, and collections. Tab and Shift+Tab
+  go through them, and Ctrl+F makes a theme a favorite.
+- **More online.** Community has what people publish on [themespace.app](https://themespace.app/explore).
+  Ctrl+O imports themes by their codes or links, and Ctrl+X takes one out of Mine. What you pick, star or
+  import stays, also without internet.
 - **The list looks like the theme you're on.** Leaving it changes nothing.
-- **Different themes for light and dark**, with Tab.
+- **Different themes for light and dark**, with Ctrl+L.
 - **"My own settings"**, last in the list, goes back to what your `vimrc` has.
 
-It works offline, contacts nobody, and needs nothing else installed.
+It works offline. Only Community and importing contact ThemeSpace. They send what you typed, and need curl.
 
 ## Install it
 

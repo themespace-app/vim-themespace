@@ -2,12 +2,35 @@
 
 :ThemeSpace                                                      *:ThemeSpace*
     Lists the themes. Type to find one by name, and move with the arrows or
-    CTRL-N and CTRL-P. <Enter> puts one on, <Tab> chooses whether that's for
-    light mode, dark mode or both, and <Esc> closes the list.
+    CTRL-N and CTRL-P.
+
+    <Enter>     puts it on, or opens a collection
+    <Tab>       the next tab, and <S-Tab> the one before
+    CTRL-F      makes it a favorite, or not any more
+    CTRL-O      imports themes by their codes or links
+    CTRL-X      takes an imported theme out of Mine
+    CTRL-L      for light and dark, light only, or dark only
+    <Esc>       leaves the search, then the collection, then the list
+    CTRL-C      closes the list
+
+    All         everything in the list
+    Favorites   what you starred
+    Mine        what you imported, or had installed in Vim
+    Official    the themes that come with ThemeSpace
+    Community   what people publish on themespace.app, the newest first
+    Collections themes that belong together
 
     A pick stays the next time Vim starts. "My own settings", last in the
     list, goes back to what your vimrc has.
 
-    If the ThemeSpace hub has Vim, a pick is for every app in its group.
+Online                                                     *themespace-online*
+    Nothing is sent until you open Community or import, and then only what
+    you typed. A theme you pick, star or import is kept, so it stays without
+    internet. It needs curl, which most computers have.
+
+The ThemeSpace hub                                            *themespace-hub*
+    If the hub has Vim, favorites and your own themes are the hub's, and a
+    pick is for every app in its group. Picking one that Vim had changes only
+    Vim.
 
 vim:tw=78:ft=help:norl:
