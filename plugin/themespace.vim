@@ -431,7 +431,9 @@ function s:Star(theme) abort
     endif
     return
   endif
-  call s:act.star(a:theme, !has_key(s:starred, a:theme.id), function("s:Starred", [s:popup, a:theme]), function("s:Tell", [s:popup]))
+  " One that was looked for before it was imported doesn't say it's in Mine.
+  let theme = get(s:by_id, a:theme.id, a:theme)
+  call s:act.star(theme, !has_key(s:starred, theme.id), function("s:Starred", [s:popup, theme]), function("s:Tell", [s:popup]))
 endfunction
 
 function s:Starred(popup, theme, ...) abort

@@ -222,7 +222,7 @@ find_theme nord "Nobody has published a theme by that name"
 key Escape; key Down; key C-f; key Escape; closed
 
 step "importing"
-menu
+menu; tab 4; until_so "nothing came" shows "Moss"
 key C-o; tmux send-keys -l "not a code"; key Enter; until_so "no reason" shows "That isn't a theme's code or link."
 key C-o; tmux send-keys -l "BCDFG"; key Enter; until_so "no reason" shows "No theme you can open has the code BCDFG."
 grep -qx "/api/plugins/vim/themes?q=BCDFG" "$home/asked" || fail "not asked"
@@ -231,6 +231,8 @@ key C-o; tmux paste-buffer -p; until_so "not pasted" shows "k7m2-qx9a"; key Ente
 until_so "not in Mine" is_open Mine
 until_so "no Fern" eval 'tmux capture-pane -p | grep -q "  Fern "'; until_so "only one came" shows "Moss"
 until_so "it doesn't say how to take it out" shows "Ctrl+X remove"
+# A star there leaves it in Mine.
+tab 2; row_is 1 "  Moss"; key C-f; key C-f; until_so "no star" shows "★"; tab 4; until_so "not in Mine" is_open Mine
 find_theme fern "Fern"; tmux send-keys Enter
 until_so "not put on" is_on "themespace #0a0b0c"
 
@@ -242,7 +244,7 @@ tab 1; until_so "the favorite is gone" shows "Moss"; until_so "the favorite is g
 tab 3; until_so "it doesn't say so" shows "Couldn't reach ThemeSpace. Press Enter to try again"
 key Enter; until_so "it doesn't try again" shows "Couldn't reach ThemeSpace. Press Enter to try again"
 key C-o; tmux send-keys -l "kqmx-htzr"; key Enter; until_so "no reason" shows "  Couldn't reach" 
-tab 4; until_so "no Mine" is_open Mine; row_is 1 "● Fern"
+tab 4; until_so "no Mine" is_open Mine; until_so "the other one is gone" shows "Moss"; row_is 1 "● Fern"
 find_theme fern "Fern"; key C-x; until_so "it's still in Mine" hides Fern
 key Escape; key Escape; closed
 menu; find_theme sly "Sly"; tmux send-keys Enter; until_so "not put on" is_on "themespace #101112"
